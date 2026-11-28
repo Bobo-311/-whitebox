@@ -1,4 +1,4 @@
-[gd_scene load_steps=58 format=4 uid="uid://ccfun1apw4e15"]
+[gd_scene load_steps=59 format=4 uid="uid://ccfun1apw4e15"]
 
 [ext_resource type="PackedScene" uid="uid://drnk45p7l2173" path="res://whitecat/white_cat.tscn" id="1_eddww"]
 [ext_resource type="Script" uid="uid://cvxn786frph7q" path="res://Maps/Basemap.gd" id="1_xj7ka"]
@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://dd7re0um1ofn0" path="res://劇情配件/cutscene_director.tscn" id="13_hiv2a"]
 [ext_resource type="PackedScene" uid="uid://cv2ii7tdg30o1" path="res://單獨物件場景/light_flower.tscn" id="14_bg1pq"]
 [ext_resource type="PackedScene" uid="uid://b18iktyqv0kuq" path="res://Maps/PortalArea/portal_area.tscn" id="15_palks"]
+[ext_resource type="Script" uid="uid://dtkrulwj5lrjv" path="res://主選單MainMenu/存檔/存檔全域系統/世界狀態/boss_world_tracker.gd" id="16_ydrmh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cw5g3"]
 texture = ExtResource("2_xj7ka")
@@ -3434,7 +3435,7 @@ color = Color(0.07058824, 0.07058824, 0.12156863, 1)
 
 [node name="PortalSpawnPoint" type="Marker2D" parent="."]
 y_sort_enabled = true
-position = Vector2(1370, 1857)
+position = Vector2(4307, 1239)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="."]
 z_index = -20
@@ -3445,7 +3446,6 @@ tile_set = SubResource("TileSet_hiv2a")
 
 [node name="player" parent="." instance=ExtResource("5_dc5a4")]
 position = Vector2(4304, 1235)
-max_hp = 100
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
 collision_layer = 8192
@@ -4940,13 +4940,13 @@ scale = Vector2(3, 3)
 position = Vector2(7356, 1198)
 scale = Vector2(3, 3)
 
-[node name="PortalArea右門" parent="." instance=ExtResource("15_palks")]
+[node name="PortalArea左門" parent="." instance=ExtResource("15_palks")]
 position = Vector2(3846.0005, 2116)
 scale = Vector2(1.3, 1.3)
 target_scene_path = "uid://dfa7qn8iuye7n"
 target_spawn_name = "From_Map9b"
 
-[node name="CollisionShape2D" parent="PortalArea右門" index="0"]
+[node name="CollisionShape2D" parent="PortalArea左門" index="0"]
 position = Vector2(-90.769615, -689.61566)
 shape = SubResource("RectangleShape2D_palks")
 
@@ -4954,4 +4954,10 @@ shape = SubResource("RectangleShape2D_palks")
 position = Vector2(4303, 1226.0001)
 scale = Vector2(1.3, 1.3)
 
-[editable path="PortalArea右門"]
+[node name="BossWorldTracker" type="Node" parent="."]
+script = ExtResource("16_ydrmh")
+
+[node name="DevTestSpawnPoint" type="Marker2D" parent="."]
+position = Vector2(4304, 1238)
+
+[editable path="PortalArea左門"]

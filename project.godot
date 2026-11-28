@@ -32,6 +32,7 @@ CheckpointManager="*res://主選單MainMenu/存檔/存檔全域系統/畫架、�
 PlayerProgress="*res://主選單MainMenu/存檔/存檔全域系統/畫架、重生、玩家管理/player_progress.gd"
 PauseMenu="*res://主選單MainMenu/暫停選單/pause_menu.tscn"
 WorldProgress="*res://主選單MainMenu/存檔/存檔全域系統/世界狀態/world_progress.gd"
+DevTestTools="*res://主選單MainMenu/存檔/存檔全域系統/劇情、儲存進度/Tests XD/DevTestTools.gd"
 
 [dialogic]
 

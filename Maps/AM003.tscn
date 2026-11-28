@@ -22245,7 +22245,7 @@ visible = false
 color = Color(0.07058824, 0.07058824, 0.12156863, 1)
 
 [node name="PortalSpawnPoint" type="Marker2D" parent="."]
-position = Vector2(1370, 1857)
+position = Vector2(956, 1407)
 
 [node name="WhiteCat" parent="." instance=ExtResource("3_42a2b")]
 visible = false
