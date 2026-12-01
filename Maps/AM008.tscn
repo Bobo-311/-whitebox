@@ -2098,6 +2098,7 @@ grow_vertical = 2
 metadata/_edit_use_anchors_ = true
 
 [node name="CanvasModulate" type="CanvasModulate" parent="."]
+visible = false
 color = Color(0.07058824, 0.07058824, 0.12156863, 1)
 
 [node name="PortalSpawnPoint" type="Marker2D" parent="."]
@@ -2219,7 +2220,6 @@ polygon = PackedVector2Array(4722.308, 2571.5388, 4722.308, 2768.462, 4506.1543,
 
 [node name="player" parent="." instance=ExtResource("2_endjd")]
 position = Vector2(2967, 1912)
-max_hp = 100
 
 [node name="a014" parent="." instance=ExtResource("9_cocp8")]
 position = Vector2(3824, 1896)
@@ -2277,6 +2277,10 @@ scale = Vector2(1.5, 1.5)
 [node name="oil_lamp2" parent="." instance=ExtResource("14_tvx3a")]
 position = Vector2(3844.0002, 604)
 scale = Vector2(1.5, 1.5)
+
+[node name="DevTestSpawnPoint" type="Marker2D" parent="."]
+position = Vector2(4457.0005, 1872)
+scale = Vector2(3.5, 3.5)
 
 [editable path="PortalArea下門"]
 [editable path="PortalArea上門"]

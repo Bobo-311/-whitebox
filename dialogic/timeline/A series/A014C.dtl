@@ -8,16 +8,16 @@ join 阿尼 (疑惑) left
 join 路克斯 (快看！) right [length="0.3"]
 路克斯 (快看！): 等等！你看遠處！
 leave --All--
-
 [signal arg="pan:cam:cam_bos_pos:1.2"]
 [wait time="1.2"]
 [signal arg="jump:boss:boss_land_pos:fall_down:idle:0.6"]
 [wait time="1.0"]
-
 join 阿尼 (驚嚇) left [animation="Shake Y" length="0.4"]
 阿尼 (驚嚇): [shake rate=30.0 level=20 connected=1]那是什麼東西啊？！！[/shake]
 [signal arg="reset:cam:0.6"]
 [signal arg="fade_out_cinematic"]
 [signal arg="unlock_combat"]
+[signal arg="story_commit:combat_unlocked"]
 leave --All-- [animation="Fade Out Down" length="0.4"]
 [wait time="0.4"]
+[signal arg="story_commit:A014C"]

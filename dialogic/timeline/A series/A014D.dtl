@@ -4,7 +4,8 @@ join 阿尼 (正常說話) left
 join 路克斯 (無言) right
 路克斯 (無言): 好噁心。
 路克斯 (無言): 先把貨物帶回去給商人看看吧。
+阿尼 (正常說話): 那我們趕快回去吧。
 [signal arg="fade_out_cinematic"]
-[signal arg="complete:got_cargo"]
+[signal arg="story_commit:flag:got_cargo"]
 leave --All-- [animation="Fade Out Down" length="0.4" wait="false"]
 [wait time="0.4" hide_text="true"]
